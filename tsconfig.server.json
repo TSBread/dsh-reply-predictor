@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "outDir": "./lib",
+    "rootDir": "./src",
+    "declaration": true,
+    "declarationDir": "./lib/types",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "experimentalDecorators": false,
+    "useDefineForClassFields": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "types": ["node"]
+  },
+  "include": [
+    "src/index.ts",
+    "src/types.ts",
+    "src/remote-info.ts",
+    "src/context-extractor.ts",
+    "src/prompt.ts",
+    "src/typert.shared.ts",
+    "src/typert.host.ts",
+    "src/typert.remote-client.ts",
+    "src/ambient.d.ts"
+  ]
+}

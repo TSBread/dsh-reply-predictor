@@ -1,0 +1,14 @@
+- insert:
+    - id: reply-predictor
+      name: dsh-reply-predictor
+      config:
+        enabled: true
+        preferFastModel: true
+        predictOnOpen: true
+        provider: ''
+        model: ''
+        maxContextMessages: 4
+        maxInputChars: 2500
+        maxOutputTokens: 128
+        timeoutMs: 12000
+        styleHint: ''

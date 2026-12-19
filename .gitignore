@@ -1,0 +1,20 @@
+# 依赖目录
+node_modules/
+
+# 打包与日志产物
+*.tgz
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# 测试缓存与覆盖率
+.vitest/
+coverage/
+
+# 操作系统临时文件
+.DS_Store
+Thumbs.db
+
+# 注意：不要忽略 lib/ 目录！
+# DeepSeek Harness 桌面端通过 GitHub 直接安装插件时不会自动运行构建脚本，
+# 仓库必须包含最新的编译产物 lib/。

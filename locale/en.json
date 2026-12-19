@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reply Predictor",
+    "description": "Codex-style ghost text suggestions in the composer: predicts your next reply from the user perspective after each AI response. Press Tab to fill or Esc to dismiss."
+  }
+}
