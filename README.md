@@ -2,6 +2,8 @@
 
 为 **DeepSeek Harness**（桌面端 Desktop App & Web UI `dsh web`）提供仿 **Codex** 体验的对话框下一句回复预测插件。
 
+![dsh-reply-predictor 效果演示](./assets/demo.gif)
+
 ## 功能特性
 
 - **纯 Codex 风格 Ghost Text**：仅在空输入框中显示灰色幽灵文本与极简 `Tab` 键帽提示，自动隐藏原生占位符避免重叠。
